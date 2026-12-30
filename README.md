@@ -1,5 +1,3 @@
-This project was submitted to the ryze.ai hackathon by Mike Sewell.
-
 <p><img src="web/public/icons/icon.svg" alt="Offline Lookout logo: a lamp casting a beam, drawn like a sector light on a chart" width="84" /></p>
 
 # Offline Lookout
@@ -11,7 +9,7 @@ and plain-language advice on what to do. Everything runs inside your browser.
 Nothing you paste ever leaves your device, and after the first visit the app
 works with the network switched off.
 
-This is a submission to the **Ryze AI Hack: Small Models** (https://open-ryze.web.app/).
+**Try it live (works offline as a PWA):** https://maikunari.github.io/offline-lookout/
 
 **Demo video (2 min):** https://youtu.be/T-4w0h66ZnQ
 
@@ -182,3 +180,7 @@ Full details, citations and the changes made to each dataset are in
   eval table shows exactly how far the model generalises and where it fails.
 - Verdicts can be wrong in both directions. The app says so, and the advice is
   always to verify through a channel you already trust.
+
+## Origin
+
+Originally built by Mike Sewell for the [Ryze AI Hack: Small Models](https://open-ryze.web.app/).
